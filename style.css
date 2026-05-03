@@ -12,27 +12,38 @@
     font-weight: normal; 
     }
 
-    .container{
+  .header{
       width: 1000px;
       background-color: #fff;
       margin: auto;
-
+      text-align:center;
     }
- h1 {
-    color: navy;
+  .content {
+  width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+  .footer {
+    text-align: left;
+    width: 1000px;
+    margin: auto;
+    padding: 20px;
+  }
+  h1 {
+    color: rgb(160, 118, 40);
     font-family: 'SeafordBold';
-    text-align: center;
   }
 
   h2 {
     font-family: SeafordRg;
-    color: navy;
-}
+    color: rgb(30, 118, 19);
+  }
 
   p.myP{
     color: brown;
     text-align: justify;
    text-justify: inter-word;
+   text-align: center;
   }
 
   p{
@@ -44,7 +55,7 @@
 
 
  body {
-        font-family: SeafordRg;
+        font-family: 'Quicksand', sans-serif;
         background-color:white;
       }
 
@@ -60,6 +71,11 @@ td {
   ol:hover{background-color: #ddd;}
 
 ul:hover{background-color: #ddd;}
+
+ul {
+  display: inline-block;
+  text-align: left;
+}
 
 ol { 
     list-style: none; 
@@ -79,6 +95,8 @@ ol li {
     font-family: SeafordRg;
     border-collapse: collapse;
     width: 30%;
+    margin-left: auto;
+    margin-right: auto;
   }
   
   #mytable td, #mytable th {
@@ -96,12 +114,13 @@ ol li {
     text-align: left;
     background-color: grey;
     color: white;
+    text-align: center;
   }
 
   label { display: inline-block; width: 100px; text-align: right; }
  
- img.myImage{
-  height: 140px;
-  width: 150px;
+ img.mjImage{
+  height: 350px;
+  width: 250px;
   border-radius: 50%;
  }
